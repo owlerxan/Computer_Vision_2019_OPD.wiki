@@ -5,3 +5,6 @@
   - Haar cascades
   - HOG
   - Bug of words
+- Ведение проекта
+- Тестирование
+- Ссылки
