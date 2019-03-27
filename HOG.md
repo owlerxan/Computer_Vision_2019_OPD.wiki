@@ -1,6 +1,6 @@
 # HOG
 
-## Реузльтаты
+## Результаты
 
 ## Ссылки
 - [Туториал по HOG'у в OpenCV](https://www.learnopencv.com/histogram-of-oriented-gradients/)
