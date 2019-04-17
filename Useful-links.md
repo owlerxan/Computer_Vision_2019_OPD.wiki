@@ -17,3 +17,5 @@ Data science from scratch - хорошая книга для того, чтоб�
 [О разбиении датасета на три части](https://towardsdatascience.com/train-validation-and-test-sets-72cb40cba9e7)
 
 [Тестовая, тренировачная и валидационная выборки. Википедия](https://en.wikipedia.org/wiki/Training,_validation,_and_test_sets)
+
+[Установка OpenCV на Ubuntu](https://www.pyimagesearch.com/2015/07/20/install-opencv-3-0-and-python-3-4-on-ubuntu/)
